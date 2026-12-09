@@ -1,0 +1,4 @@
+.csb-bar { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+.csb-chip { padding: 5px 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 999px; font-size: 0.78rem; cursor: pointer; }
+.csb-chip:hover { border-color: var(--uca-blue); }
+.csb-chip.active { background: var(--uca-blue); color: #fff; border-color: var(--uca-blue); }

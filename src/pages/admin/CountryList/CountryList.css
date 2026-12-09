@@ -1,0 +1,44 @@
+.cl-periods { display: flex; flex-direction: column; gap: 8px; }
+.cl-period-row { display: grid; grid-template-columns: 1fr 1fr 34px; gap: 8px; align-items: center; }
+.cl-period-row input { width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; font-size: 0.85rem; background: var(--surface); color: var(--text); }
+.cl-period-row input:focus { border-color: var(--uca-blue); outline: none; }
+.cl-period-head { display: grid; grid-template-columns: 1fr 1fr 34px; gap: 8px; font-size: 0.74rem; color: var(--text-secondary); }
+.cl-add-period { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; background: transparent; border: 1px dashed var(--uca-blue); color: var(--uca-blue); border-radius: 8px; padding: 6px 12px; font-size: 0.8rem; cursor: pointer; }
+.cl-add-period:hover { background: rgba(30, 64, 175, 0.06); }
+.cl-remove { width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border); background: transparent; color: #dc2626; border-radius: 8px; cursor: pointer; }
+.cl-count { display: inline-block; margin-left: 6px; font-size: 0.68rem; color: var(--uca-blue); background: rgba(30, 64, 175, 0.1); border-radius: 10px; padding: 1px 7px; cursor: help; }
+.cl-sn { width: 56px; color: var(--text-secondary); text-align: center; }
+.cl-center { text-align: center; }
+.cl-date-filter { display: inline-flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--text-secondary); }
+.cl-date-filter input { padding: 6px 8px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); font-size: 0.8rem; }
+.cl-dir { appearance: none; -webkit-appearance: none; width: 14px; height: 14px; border-radius: 3px; border: none; background: #f97316; cursor: pointer; margin: 0; vertical-align: middle; flex: none; }
+.cl-dir:checked { background: #2563eb; }
+.cl-dir:disabled { cursor: default; opacity: 0.9; }
+.cl-dot { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin: 0 5px 0 8px; vertical-align: middle; }
+.cl-dot-direct { background: #2563eb; }
+.cl-dot-indirect { background: #f97316; }
+.cl-tile-meta { font-size: 0.72rem; color: var(--gray-500, #64748b); }
+.cl-tile-meta .cl-dot:first-child { margin-left: 0; }
+.cl-totals { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 0.82rem; color: var(--text-secondary, #64748b); padding: 14px 2px 0; }
+.cl-totals .cl-dot { margin-left: 0; }
+.cl-totals strong { color: var(--text, #0f172a); }
+.cl-dir-row { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; }
+.cl-breadcrumb { font-size: 0.8rem; color: var(--gray-500, #64748b); margin-bottom: 6px; }
+.cl-breadcrumb a { color: var(--uca-blue, #1565c0); font-weight: 600; text-decoration: none; }
+
+.cl-name-wrap { display: inline-flex; align-items: center; gap: 8px; text-align: left; }
+.cl-hist-btn { display: inline-flex; align-items: center; gap: 3px; border: 1px solid var(--border, #e2e8f0); background: transparent; color: var(--uca-blue, #1e40af); border-radius: 10px; padding: 1px 6px; font-size: 0.68rem; cursor: pointer; line-height: 1.4; }
+.cl-hist-btn svg { transition: transform 0.15s; }
+.cl-hist-btn.open svg { transform: rotate(90deg); }
+.cl-hist-btn:hover { background: rgba(30, 64, 175, 0.08); }
+body .ts-table tbody tr.cl-row-red > td { background: #fee2e2 !important; color: #991b1b; }
+body .ts-table tbody tr.cl-row-red > td .cl-hist-btn { color: #991b1b; border-color: #fca5a5; }
+body .ts-table tbody tr.cl-hist-row > td { background: #f8fafc !important; padding: 8px 16px 12px 64px; text-align: left !important; }
+.cl-hist { display: flex; flex-direction: column; gap: 6px; }
+.cl-hist-item { display: flex; align-items: center; gap: 12px; font-size: 0.8rem; color: var(--text-secondary, #64748b); }
+.cl-hist-item.latest { color: var(--text, #0f172a); font-weight: 600; }
+.cl-hist-tag { min-width: 52px; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--text-secondary, #64748b); }
+.cl-hist-item.latest .cl-hist-tag { color: #2563eb; }
+.cl-hist-change { color: #b45309; font-size: 0.76rem; }
+.cl-dot-red { background: #dc2626; }
+.cl-tile-red { display: inline-block; margin-left: 8px; background: #ef4444; color: #fff; border-radius: 10px; padding: 0 7px; font-size: 0.7rem; font-weight: 700; line-height: 1.5; }
